@@ -39,6 +39,34 @@ OUTPUT_DETAIL: detailed
 
 #  Linter Configuration
 MARKDOWN_MARKDOWNLINT_CONFIG_FILE: .markdownlint.json
+# Release headings can repeat across versions in these component changelogs.
+MARKDOWN_MARKDOWNLINT_ARGUMENTS:
+  - --ignore
+  - prepare-3d-model-release/CHANGELOG.md
+  - --ignore
+  - publish-3d-model-release/CHANGELOG.md
+  - --ignore
+  - publish-thingiverse/CHANGELOG.md
+  - --ignore
+  - publish-youtube/CHANGELOG.md
+  - --ignore
+  - prepare-printables-upload/CHANGELOG.md
+  - --ignore
+  - upload-printables-browser/CHANGELOG.md
+  - --ignore
+  - prepare-cad-turntable/CHANGELOG.md
+MARKDOWN_MARKDOWNLINT_PRE_COMMANDS:
+  - command: >-
+      markdownlint --config .markdownlint-changelog.json
+      prepare-3d-model-release/CHANGELOG.md
+      publish-3d-model-release/CHANGELOG.md
+      publish-thingiverse/CHANGELOG.md
+      publish-youtube/CHANGELOG.md
+      prepare-printables-upload/CHANGELOG.md
+      upload-printables-browser/CHANGELOG.md
+      prepare-cad-turntable/CHANGELOG.md
+    cwd: workspace
+    continue_if_failed: false
 
 JSON_JSONLINT_ARGUMENTS:
   - --comments
