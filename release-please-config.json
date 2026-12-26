@@ -7,19 +7,54 @@
   "tag-separator": "-",
   "packages": {
     "prepare-3d-model-release": {
-      "package-name": "prepare-3d-model-release"
+      "package-name": "prepare-3d-model-release",
+      "extra-files": [
+        {
+          "path": "uv.lock",
+          "type": "toml",
+          "jsonpath": "$.package[?(@.name.value=='prepare-3d-model-release')].version"
+        }
+      ]
     },
     "publish-3d-model-release": {
-      "package-name": "publish-3d-model-release"
+      "package-name": "publish-3d-model-release",
+      "extra-files": [
+        {
+          "path": "uv.lock",
+          "type": "toml",
+          "jsonpath": "$.package[?(@.name.value=='publish-3d-model-release')].version"
+        }
+      ]
     },
     "publish-thingiverse": {
-      "package-name": "publish-thingiverse"
+      "package-name": "publish-thingiverse",
+      "extra-files": [
+        {
+          "path": "uv.lock",
+          "type": "toml",
+          "jsonpath": "$.package[?(@.name.value=='publish-thingiverse')].version"
+        }
+      ]
     },
     "publish-youtube": {
-      "package-name": "publish-youtube"
+      "package-name": "publish-youtube",
+      "extra-files": [
+        {
+          "path": "uv.lock",
+          "type": "toml",
+          "jsonpath": "$.package[?(@.name.value=='publish-youtube')].version"
+        }
+      ]
     },
     "prepare-printables-upload": {
-      "package-name": "prepare-printables-upload"
+      "package-name": "prepare-printables-upload",
+      "extra-files": [
+        {
+          "path": "uv.lock",
+          "type": "toml",
+          "jsonpath": "$.package[?(@.name.value=='prepare-printables-upload')].version"
+        }
+      ]
     },
     "upload-printables-browser": {
       "package-name": "upload-printables-browser",
